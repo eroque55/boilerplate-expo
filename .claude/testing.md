@@ -99,7 +99,7 @@ Priority order:
 1. **Pure functions** — `utils/validators.ts`, `utils/format.ts`. Highest value
    per line, no setup.
 2. **Behavior we deliberately built** — the double-press guard, the API message
-   extraction in `handleError`.
+   extraction in `handleError`, the token refresh in `services/http.ts`.
 3. **Component contracts** — renders what it should, calls what it should.
 
 Do not test library behavior, styling, or implementation details.
