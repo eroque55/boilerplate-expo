@@ -1,3 +1,9 @@
+---
+trigger: glob
+globs: '**/*.test.ts, **/*.test.tsx, src/test/**, jest.setup.js, jest.config.js'
+description: 'How tests are written here: Jest + Testing Library v14 (async API), renderWithProviders, existing mocks, timers and what to test.'
+---
+
 # Testing
 
 Read this before writing or fixing a test.

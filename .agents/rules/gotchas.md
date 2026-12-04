@@ -1,3 +1,8 @@
+---
+trigger: model_decision
+description: 'Decisions already made in this Expo app: the anchor route, styling wrappers, haptics, storage, token refresh, session storage, the API URL, error messages, the known lint warnings, dependencies and the NativeWind shim. Read before touching navigation, auth, storage, haptics, styling or dependencies.'
+---
+
 # Gotchas
 
 Traps in this project that cost real debugging time. Each one is a decision
@@ -77,8 +82,9 @@ pending work:
 | `Input`                         | `react-hooks/refs`                | `ref={field.ref}` from react-hook-form                                                                                                          |
 | `useUpdate`                     | `react-hooks/set-state-in-effect` | `checkForUpdates` is async — setState happens after an `await`, so there is no cascading render. The rule cannot see through the async boundary |
 
-A sixth warning means you introduced it. Do not silence any of these with
-`eslint-disable` to make a diff look clean.
+`yarn lint` runs with `--max-warnings 5`, so a sixth warning fails it. Fix
+the code that introduced it; do not raise the number, and do not silence any
+of these with `eslint-disable` to make a diff look clean.
 
 ## Token refresh is deduplicated
 
