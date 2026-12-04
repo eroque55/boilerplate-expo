@@ -1,4 +1,4 @@
-/* eslint-disable no-restricted-imports */
+/* eslint-disable no-restricted-imports -- the backdrop needs the raw Pressable: the wrapper adds a haptic and a pressed overlay that a backdrop must not show */
 import { PropsWithChildren, useEffect } from 'react';
 import { BackHandler, Pressable } from 'react-native';
 import {

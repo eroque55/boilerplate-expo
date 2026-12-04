@@ -1,4 +1,4 @@
-// eslint-disable-next-line no-restricted-imports
+// eslint-disable-next-line no-restricted-imports -- this is the Image wrapper every screen must use instead
 import { Image as ExpoImage, ImageProps } from 'expo-image';
 import { PropsWithChildren, useState } from 'react';
 import { View, ViewProps } from 'react-native';

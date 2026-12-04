@@ -1,7 +1,5 @@
 import { isValid, parse } from 'date-fns';
 
-import { zipCodeService } from '@/services/api/cep';
-
 export const validateDate = (
   date: string,
   minimumYear?: number,
@@ -143,20 +141,6 @@ export const validateCpfOrCnpj = (value: string) => {
     return true;
   }
   return false;
-};
-
-export const validateZipCode = async (zipCode: string) => {
-  try {
-    const response = await zipCodeService.getAddress(zipCode);
-
-    if (!response) {
-      return false;
-    }
-
-    return true;
-  } catch {
-    return false;
-  }
 };
 
 export const validatePhone = (phone?: string) => {

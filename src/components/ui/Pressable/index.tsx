@@ -1,4 +1,4 @@
-/* eslint-disable no-restricted-imports */
+/* eslint-disable no-restricted-imports -- this is the Pressable wrapper every screen must use instead */
 import { ComponentProps, PropsWithChildren } from 'react';
 import {
   GestureResponderEvent,
